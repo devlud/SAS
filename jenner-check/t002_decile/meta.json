@@ -1,0 +1,7 @@
+{
+ "bundle": "t002_decile",
+ "source_file": "decile.sas",
+ "source_blob_sha": "dafa0a03aed73d91f254ad0dd6b04d98b911bd68",
+ "source_commit": "0020ead2f41a5b28f8827b9f7b6fda7f10cd99b2",
+ "notes": "decile assignment from COUNT INTO macro variable; 25-row mock table. script.sas is byte-identical to the source; sample data lives in autoexec.sas."
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-30T06:10:00Z",
+  "_captured_run_id": "r_92c75e9540d14757b07ffdce1d720912",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.TABLE has 25 observations and 1 variables.",
+    "NOTE: There were 25 observations read from the data set WORK.TABLE.",
+    "NOTE: The data set WORK.TABLE has 25 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+ "bundle": "t001_sum_in_list",
+ "source_file": "astuce_SQL.sas",
+ "source_blob_sha": "8546e8552f8b1859bbc90a32ee339150b02a7123",
+ "source_commit": "0020ead2f41a5b28f8827b9f7b6fda7f10cd99b2",
+ "notes": "SUM over a boolean IN() flag; 4-row mock table named data. script.sas is byte-identical to the source; sample data lives in autoexec.sas."
+}
