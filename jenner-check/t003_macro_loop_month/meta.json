@@ -1,0 +1,7 @@
+{
+ "bundle": "t003_macro_loop_month",
+ "source_file": "solution_mois_13.sas",
+ "source_blob_sha": "7d0b8bf32fb9314a2c88b07b11c19a06b25c1968",
+ "source_commit": "0020ead2f41a5b28f8827b9f7b6fda7f10cd99b2",
+ "notes": "month-loop macro that skips month 13; runs as written, no data. script.sas is byte-identical to the source; sample data lives in autoexec.sas."
+}

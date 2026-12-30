@@ -1,0 +1,167 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4
+5
+6          %macro loop(start_month=, stop_month=);
+7
+8          %local month;
+9
+10         %do month=&start_month %to &stop_month;
+11
+12         %put Month: &month *** ;
+13
+14         %if %substr(&month, 5, 2) = 12 %then %let month = %eval(&month + 88);
+15
+16         %end;
+17
+18         %mend loop;
+19
+20         %loop(start_month=200301, stop_month=201502);
+Month: 200301 ***
+Month: 200302 ***
+Month: 200303 ***
+Month: 200304 ***
+Month: 200305 ***
+Month: 200306 ***
+Month: 200307 ***
+Month: 200308 ***
+Month: 200309 ***
+Month: 200310 ***
+Month: 200311 ***
+Month: 200312 ***
+Month: 200401 ***
+Month: 200402 ***
+Month: 200403 ***
+Month: 200404 ***
+Month: 200405 ***
+Month: 200406 ***
+Month: 200407 ***
+Month: 200408 ***
+Month: 200409 ***
+Month: 200410 ***
+Month: 200411 ***
+Month: 200412 ***
+Month: 200501 ***
+Month: 200502 ***
+Month: 200503 ***
+Month: 200504 ***
+Month: 200505 ***
+Month: 200506 ***
+Month: 200507 ***
+Month: 200508 ***
+Month: 200509 ***
+Month: 200510 ***
+Month: 200511 ***
+Month: 200512 ***
+Month: 200601 ***
+Month: 200602 ***
+Month: 200603 ***
+Month: 200604 ***
+Month: 200605 ***
+Month: 200606 ***
+Month: 200607 ***
+Month: 200608 ***
+Month: 200609 ***
+Month: 200610 ***
+Month: 200611 ***
+Month: 200612 ***
+Month: 200701 ***
+Month: 200702 ***
+Month: 200703 ***
+Month: 200704 ***
+Month: 200705 ***
+Month: 200706 ***
+Month: 200707 ***
+Month: 200708 ***
+Month: 200709 ***
+Month: 200710 ***
+Month: 200711 ***
+Month: 200712 ***
+Month: 200801 ***
+Month: 200802 ***
+Month: 200803 ***
+Month: 200804 ***
+Month: 200805 ***
+Month: 200806 ***
+Month: 200807 ***
+Month: 200808 ***
+Month: 200809 ***
+Month: 200810 ***
+Month: 200811 ***
+Month: 200812 ***
+Month: 200901 ***
+Month: 200902 ***
+Month: 200903 ***
+Month: 200904 ***
+Month: 200905 ***
+Month: 200906 ***
+Month: 200907 ***
+Month: 200908 ***
+Month: 200909 ***
+Month: 200910 ***
+Month: 200911 ***
+Month: 200912 ***
+Month: 201001 ***
+Month: 201002 ***
+Month: 201003 ***
+Month: 201004 ***
+Month: 201005 ***
+Month: 201006 ***
+Month: 201007 ***
+Month: 201008 ***
+Month: 201009 ***
+Month: 201010 ***
+Month: 201011 ***
+Month: 201012 ***
+Month: 201101 ***
+Month: 201102 ***
+Month: 201103 ***
+Month: 201104 ***
+Month: 201105 ***
+Month: 201106 ***
+Month: 201107 ***
+Month: 201108 ***
+Month: 201109 ***
+Month: 201110 ***
+Month: 201111 ***
+Month: 201112 ***
+Month: 201201 ***
+Month: 201202 ***
+Month: 201203 ***
+Month: 201204 ***
+Month: 201205 ***
+Month: 201206 ***
+Month: 201207 ***
+Month: 201208 ***
+Month: 201209 ***
+Month: 201210 ***
+Month: 201211 ***
+Month: 201212 ***
+Month: 201301 ***
+Month: 201302 ***
+Month: 201303 ***
+Month: 201304 ***
+Month: 201305 ***
+Month: 201306 ***
+Month: 201307 ***
+Month: 201308 ***
+Month: 201309 ***
+Month: 201310 ***
+Month: 201311 ***
+Month: 201312 ***
+Month: 201401 ***
+Month: 201402 ***
+Month: 201403 ***
+Month: 201404 ***
+Month: 201405 ***
+Month: 201406 ***
+Month: 201407 ***
+Month: 201408 ***
+Month: 201409 ***
+Month: 201410 ***
+Month: 201411 ***
+Month: 201412 ***
+Month: 201501 ***
+Month: 201502 ***
